@@ -2,7 +2,7 @@
 
 Um "wrapped" do Last.fm como **cidade 3D interativa**: cada prédio é um gênero, cada andar é um artista (o mais ouvido no topo) e o pódio é o "Outros". A altura vem dos minutos ouvidos no ano.
 
-> Demo: `https://SEU_USUARIO.github.io/NOME_DO_REPO/` (depois de ativar o GitHub Pages)
+> Demo: 'https://diegobonadiman.github.io/music-city/web/'
 
 ## Como usar a visualização
 Arraste para orbitar, role ou pince para dar zoom, passe o cursor num andar para ver o artista e **clique** para abrir os detalhes (minutos, reproduções, % do gênero e as músicas mais ouvidas). O botão "Vista isométrica" volta ao ângulo inicial.
