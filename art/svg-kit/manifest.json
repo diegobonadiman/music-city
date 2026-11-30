@@ -1,0 +1,778 @@
+{
+  "projecao": "isometrica 2:1",
+  "tijolo": [
+    120,
+    60
+  ],
+  "contorno": {
+    "cor": "#3d4748",
+    "grosso": 1.2,
+    "fino": 0.6
+  },
+  "quadra": {
+    "largura": 216,
+    "altura": 118,
+    "centro_do_lote": [
+      108,
+      54
+    ],
+    "predio_translate": "[36, 18 - hp]"
+  },
+  "espacamento": {
+    "gap_ratio": 0.55,
+    "formula": "passo = 108*(1+gap); centro(i,j) = ((i-j)*passo, (i+j)*passo/2); desenhar por i+j crescente"
+  },
+  "altura_andar": {
+    "formula": "h = 8 + 28*sqrt(min/min_max_global), 8..36; artista #1 no topo; 8 andares + pódio Outros",
+    "corpo_passo": 24
+  },
+  "podio": {
+    "altura": "hp = 16 + 30*sqrt(resto/maior_resto), onde resto = minutos do item Outros (N artistas) do genero"
+  },
+  "regra_empilhar": "fatia de altura h: ty = y_base_esq - 30 - h; depois y_base_esq -= h (x=12 sobre o podio); ordem pe -> corpo -> cabeca",
+  "generos": {
+    "indie": {
+      "nome": "Indie",
+      "estilo_json": "midcentury",
+      "hp": 46,
+      "alturas_andares": [
+        19,
+        20,
+        22,
+        22,
+        23,
+        24,
+        31,
+        36
+      ],
+      "corpos": [
+        {
+          "modo": "cobogo",
+          "cor": "#f0d9a6"
+        },
+        {
+          "modo": "vidro",
+          "cor": "#bfdcdc"
+        },
+        {
+          "modo": "madeira",
+          "cor": "#e9b99a"
+        },
+        {
+          "modo": "fita",
+          "cor": "#e6d8b8"
+        }
+      ],
+      "topo": "plano",
+      "podio": "vitrine",
+      "beiral": "#e4d3ae",
+      "acento": "#e9a58c",
+      "arquivos": [
+        "indie/podio.svg",
+        "indie/pe.svg",
+        "indie/cabeca_v1.svg",
+        "indie/cabeca_v2_acc.svg",
+        "indie/corpo1_cobogo_h24.svg",
+        "indie/corpo1_cobogo_h48.svg",
+        "indie/corpo2_vidro_h24.svg",
+        "indie/corpo2_vidro_h48.svg",
+        "indie/corpo3_madeira_h24.svg",
+        "indie/corpo3_madeira_h48.svg",
+        "indie/corpo4_fita_h24.svg",
+        "indie/corpo4_fita_h48.svg",
+        "indie/topo.svg",
+        "indie/quadra_real.svg"
+      ]
+    },
+    "rock": {
+      "nome": "Rock",
+      "estilo_json": "industrial",
+      "hp": 39,
+      "alturas_andares": [
+        17,
+        17,
+        19,
+        19,
+        20,
+        20,
+        24,
+        24
+      ],
+      "corpos": [
+        {
+          "modo": "corrugado",
+          "cor": "#c3cbd6"
+        },
+        {
+          "modo": "grade",
+          "cor": "#d9c0b3"
+        },
+        {
+          "modo": "tijolo",
+          "cor": "#cfa99c"
+        },
+        {
+          "modo": "fita",
+          "cor": "#bfc9cf"
+        }
+      ],
+      "topo": "chamine",
+      "podio": "docas",
+      "beiral": null,
+      "acento": "#e07f6e",
+      "arquivos": [
+        "rock/podio.svg",
+        "rock/pe.svg",
+        "rock/cabeca_v1.svg",
+        "rock/cabeca_v2_acc.svg",
+        "rock/corpo1_corrugado_h24.svg",
+        "rock/corpo1_corrugado_h48.svg",
+        "rock/corpo2_grade_h24.svg",
+        "rock/corpo2_grade_h48.svg",
+        "rock/corpo3_tijolo_h24.svg",
+        "rock/corpo3_tijolo_h48.svg",
+        "rock/corpo4_fita_h24.svg",
+        "rock/corpo4_fita_h48.svg",
+        "rock/topo.svg",
+        "rock/quadra_real.svg"
+      ]
+    },
+    "asia": {
+      "nome": "K-pop, J-pop & J-rock",
+      "estilo_json": "pagoda",
+      "hp": 32,
+      "alturas_andares": [
+        15,
+        16,
+        18,
+        18,
+        19,
+        22,
+        24,
+        28
+      ],
+      "corpos": [
+        {
+          "modo": "colunas",
+          "cor": "#efd0c4"
+        },
+        {
+          "modo": "cobogo",
+          "cor": "#f3e6c8"
+        },
+        {
+          "modo": "madeira",
+          "cor": "#eeb0a6"
+        },
+        {
+          "modo": "grade",
+          "cor": "#f0d9b8"
+        }
+      ],
+      "topo": "pagoda",
+      "podio": "pilotis",
+      "beiral": "#e8998d",
+      "acento": "#e9857a",
+      "arquivos": [
+        "asia/podio.svg",
+        "asia/pe.svg",
+        "asia/cabeca_v1.svg",
+        "asia/cabeca_v2_acc.svg",
+        "asia/corpo1_colunas_h24.svg",
+        "asia/corpo1_colunas_h48.svg",
+        "asia/corpo2_cobogo_h24.svg",
+        "asia/corpo2_cobogo_h48.svg",
+        "asia/corpo3_madeira_h24.svg",
+        "asia/corpo3_madeira_h48.svg",
+        "asia/corpo4_grade_h24.svg",
+        "asia/corpo4_grade_h48.svg",
+        "asia/topo.svg",
+        "asia/quadra_real.svg"
+      ]
+    },
+    "metal": {
+      "nome": "Metal & Hardcore",
+      "estilo_json": "gothic",
+      "hp": 29,
+      "alturas_andares": [
+        14,
+        15,
+        16,
+        17,
+        17,
+        19,
+        22,
+        24
+      ],
+      "corpos": [
+        {
+          "modo": "corrugado",
+          "cor": "#bfbbd3"
+        },
+        {
+          "modo": "fita",
+          "cor": "#c6d8d4"
+        },
+        {
+          "modo": "gotico",
+          "cor": "#d3cde0"
+        },
+        {
+          "modo": "gotico",
+          "cor": "#bfc7d9"
+        }
+      ],
+      "topo": "coroa",
+      "podio": "ogivas",
+      "beiral": null,
+      "acento": "#e8978c",
+      "arquivos": [
+        "metal/podio.svg",
+        "metal/pe.svg",
+        "metal/cabeca_v1.svg",
+        "metal/cabeca_v2_acc.svg",
+        "metal/corpo1_corrugado_h24.svg",
+        "metal/corpo1_corrugado_h48.svg",
+        "metal/corpo2_fita_h24.svg",
+        "metal/corpo2_fita_h48.svg",
+        "metal/corpo3_gotico_h24.svg",
+        "metal/corpo3_gotico_h48.svg",
+        "metal/corpo4_gotico_h24.svg",
+        "metal/corpo4_gotico_h48.svg",
+        "metal/topo.svg",
+        "metal/quadra_real.svg"
+      ]
+    },
+    "mpb": {
+      "nome": "MPB & Brasil",
+      "estilo_json": "brazilian_modernism",
+      "hp": 25,
+      "alturas_andares": [
+        15,
+        15,
+        16,
+        16,
+        18,
+        19,
+        21,
+        23
+      ],
+      "corpos": [
+        {
+          "modo": "cobogo",
+          "cor": "#f0d9a6"
+        },
+        {
+          "modo": "fita",
+          "cor": "#f2c4a3"
+        },
+        {
+          "modo": "colunas",
+          "cor": "#cfe2c7"
+        },
+        {
+          "modo": "madeira",
+          "cor": "#bcdbe0"
+        }
+      ],
+      "topo": "caixa",
+      "podio": "pilotis",
+      "beiral": null,
+      "acento": "#e98f6f",
+      "arquivos": [
+        "mpb/podio.svg",
+        "mpb/pe.svg",
+        "mpb/cabeca_v1.svg",
+        "mpb/cabeca_v2_acc.svg",
+        "mpb/corpo1_cobogo_h24.svg",
+        "mpb/corpo1_cobogo_h48.svg",
+        "mpb/corpo2_fita_h24.svg",
+        "mpb/corpo2_fita_h48.svg",
+        "mpb/corpo3_colunas_h24.svg",
+        "mpb/corpo3_colunas_h48.svg",
+        "mpb/corpo4_madeira_h24.svg",
+        "mpb/corpo4_madeira_h48.svg",
+        "mpb/topo.svg",
+        "mpb/quadra_real.svg"
+      ]
+    },
+    "pop": {
+      "nome": "Pop",
+      "estilo_json": "postmodern",
+      "hp": 28,
+      "alturas_andares": [
+        14,
+        14,
+        14,
+        15,
+        16,
+        17,
+        19,
+        21
+      ],
+      "corpos": [
+        {
+          "modo": "vidro",
+          "cor": "#f4c1d3"
+        },
+        {
+          "modo": "grade",
+          "cor": "#c9d8f1"
+        },
+        {
+          "modo": "cobogo",
+          "cor": "#f7e3a8"
+        },
+        {
+          "modo": "fita",
+          "cor": "#cdeadf"
+        }
+      ],
+      "topo": "escalonado",
+      "podio": "vitrine",
+      "beiral": null,
+      "acento": "#f08fb0",
+      "arquivos": [
+        "pop/podio.svg",
+        "pop/pe.svg",
+        "pop/cabeca_v1.svg",
+        "pop/cabeca_v2_acc.svg",
+        "pop/corpo1_vidro_h24.svg",
+        "pop/corpo1_vidro_h48.svg",
+        "pop/corpo2_grade_h24.svg",
+        "pop/corpo2_grade_h48.svg",
+        "pop/corpo3_cobogo_h24.svg",
+        "pop/corpo3_cobogo_h48.svg",
+        "pop/corpo4_fita_h24.svg",
+        "pop/corpo4_fita_h48.svg",
+        "pop/topo.svg",
+        "pop/quadra_real.svg"
+      ]
+    },
+    "dreampop": {
+      "nome": "Dream pop & Shoegaze",
+      "estilo_json": "art_nouveau",
+      "hp": 25,
+      "alturas_andares": [
+        13,
+        14,
+        16,
+        16,
+        17,
+        18,
+        20,
+        22
+      ],
+      "corpos": [
+        {
+          "modo": "arqueada",
+          "cor": "#d8cdea"
+        },
+        {
+          "modo": "arqueada",
+          "cor": "#cfe6dc"
+        },
+        {
+          "modo": "arqueada",
+          "cor": "#f2d5d9"
+        },
+        {
+          "modo": "colunas",
+          "cor": "#e4dcf0"
+        }
+      ],
+      "topo": "bulbo",
+      "podio": "arcadas",
+      "beiral": null,
+      "acento": "#b9a6dc",
+      "arquivos": [
+        "dreampop/podio.svg",
+        "dreampop/pe.svg",
+        "dreampop/cabeca_v1.svg",
+        "dreampop/cabeca_v2_acc.svg",
+        "dreampop/corpo1_arqueada_h24.svg",
+        "dreampop/corpo1_arqueada_h48.svg",
+        "dreampop/corpo2_arqueada_h24.svg",
+        "dreampop/corpo2_arqueada_h48.svg",
+        "dreampop/corpo3_arqueada_h24.svg",
+        "dreampop/corpo3_arqueada_h48.svg",
+        "dreampop/corpo4_colunas_h24.svg",
+        "dreampop/corpo4_colunas_h48.svg",
+        "dreampop/topo.svg",
+        "dreampop/quadra_real.svg"
+      ]
+    },
+    "folk": {
+      "nome": "Folk & Singer-songwriter",
+      "estilo_json": "rustic",
+      "hp": 29,
+      "alturas_andares": [
+        13,
+        14,
+        14,
+        14,
+        15,
+        15,
+        17,
+        19
+      ],
+      "corpos": [
+        {
+          "modo": "madeira",
+          "cor": "#e6d2b0"
+        },
+        {
+          "modo": "tijolo",
+          "cor": "#d9c3a0"
+        },
+        {
+          "modo": "madeira",
+          "cor": "#cde0c4"
+        },
+        {
+          "modo": "grade",
+          "cor": "#e9c9bd"
+        }
+      ],
+      "topo": "gable",
+      "podio": "pilotis",
+      "beiral": null,
+      "acento": "#c97f6b",
+      "arquivos": [
+        "folk/podio.svg",
+        "folk/pe.svg",
+        "folk/cabeca_v1.svg",
+        "folk/cabeca_v2_acc.svg",
+        "folk/corpo1_madeira_h24.svg",
+        "folk/corpo1_madeira_h48.svg",
+        "folk/corpo2_tijolo_h24.svg",
+        "folk/corpo2_tijolo_h48.svg",
+        "folk/corpo3_madeira_h24.svg",
+        "folk/corpo3_madeira_h48.svg",
+        "folk/corpo4_grade_h24.svg",
+        "folk/corpo4_grade_h48.svg",
+        "folk/topo.svg",
+        "folk/quadra_real.svg"
+      ]
+    },
+    "rock_brasil": {
+      "nome": "Rock Brasil",
+      "estilo_json": "brutalist",
+      "hp": 16,
+      "alturas_andares": [
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        13,
+        23,
+        29
+      ],
+      "corpos": [
+        {
+          "modo": "concreto",
+          "cor": "#d4d0c8"
+        },
+        {
+          "modo": "concreto",
+          "cor": "#c8cdd0"
+        },
+        {
+          "modo": "grade",
+          "cor": "#d9cfc4"
+        },
+        {
+          "modo": "cobogo",
+          "cor": "#cfcac2"
+        }
+      ],
+      "topo": "escalonado",
+      "podio": "docas",
+      "beiral": null,
+      "acento": "#e8978c",
+      "arquivos": [
+        "rock_brasil/podio.svg",
+        "rock_brasil/pe.svg",
+        "rock_brasil/cabeca_v1.svg",
+        "rock_brasil/cabeca_v2_acc.svg",
+        "rock_brasil/corpo1_concreto_h24.svg",
+        "rock_brasil/corpo1_concreto_h48.svg",
+        "rock_brasil/corpo2_concreto_h24.svg",
+        "rock_brasil/corpo2_concreto_h48.svg",
+        "rock_brasil/corpo3_grade_h24.svg",
+        "rock_brasil/corpo3_grade_h48.svg",
+        "rock_brasil/corpo4_cobogo_h24.svg",
+        "rock_brasil/corpo4_cobogo_h48.svg",
+        "rock_brasil/topo.svg",
+        "rock_brasil/quadra_real.svg"
+      ]
+    },
+    "emo": {
+      "nome": "Emo & Post-hardcore",
+      "estilo_json": "victorian",
+      "hp": 19,
+      "alturas_andares": [
+        10,
+        10,
+        10,
+        11,
+        12,
+        17,
+        17,
+        28
+      ],
+      "corpos": [
+        {
+          "modo": "madeira",
+          "cor": "#cdbfd6"
+        },
+        {
+          "modo": "tijolo",
+          "cor": "#c9a9b5"
+        },
+        {
+          "modo": "arqueada",
+          "cor": "#b9bdd4"
+        },
+        {
+          "modo": "colunas",
+          "cor": "#d9c9d6"
+        }
+      ],
+      "topo": "mansarda",
+      "podio": "arcadas",
+      "beiral": null,
+      "acento": "#a87fa3",
+      "arquivos": [
+        "emo/podio.svg",
+        "emo/pe.svg",
+        "emo/cabeca_v1.svg",
+        "emo/cabeca_v2_acc.svg",
+        "emo/corpo1_madeira_h24.svg",
+        "emo/corpo1_madeira_h48.svg",
+        "emo/corpo2_tijolo_h24.svg",
+        "emo/corpo2_tijolo_h48.svg",
+        "emo/corpo3_arqueada_h24.svg",
+        "emo/corpo3_arqueada_h48.svg",
+        "emo/corpo4_colunas_h24.svg",
+        "emo/corpo4_colunas_h48.svg",
+        "emo/topo.svg",
+        "emo/quadra_real.svg"
+      ]
+    },
+    "eletronica": {
+      "nome": "Eletrônica",
+      "estilo_json": "hightech",
+      "hp": 24,
+      "alturas_andares": [
+        12,
+        13,
+        13,
+        13,
+        14,
+        15,
+        15,
+        18
+      ],
+      "corpos": [
+        {
+          "modo": "vidro",
+          "cor": "#bfe0e8"
+        },
+        {
+          "modo": "fita",
+          "cor": "#cfc8ee"
+        },
+        {
+          "modo": "vidro",
+          "cor": "#c3ecd9"
+        },
+        {
+          "modo": "cobogo",
+          "cor": "#dad3f2"
+        }
+      ],
+      "topo": "radome",
+      "podio": "vitrine",
+      "beiral": null,
+      "acento": "#e7a0e6",
+      "arquivos": [
+        "eletronica/podio.svg",
+        "eletronica/pe.svg",
+        "eletronica/cabeca_v1.svg",
+        "eletronica/cabeca_v2_acc.svg",
+        "eletronica/corpo1_vidro_h24.svg",
+        "eletronica/corpo1_vidro_h48.svg",
+        "eletronica/corpo2_fita_h24.svg",
+        "eletronica/corpo2_fita_h48.svg",
+        "eletronica/corpo3_vidro_h24.svg",
+        "eletronica/corpo3_vidro_h48.svg",
+        "eletronica/corpo4_cobogo_h24.svg",
+        "eletronica/corpo4_cobogo_h48.svg",
+        "eletronica/topo.svg",
+        "eletronica/quadra_real.svg"
+      ]
+    },
+    "classica_trilhas": {
+      "nome": "Clássica & Trilhas",
+      "estilo_json": "neoclassical",
+      "hp": 22,
+      "alturas_andares": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        13,
+        21
+      ],
+      "corpos": [
+        {
+          "modo": "colunas",
+          "cor": "#efe8d8"
+        },
+        {
+          "modo": "colunas",
+          "cor": "#e3dcec"
+        },
+        {
+          "modo": "grade",
+          "cor": "#dfe8e4"
+        },
+        {
+          "modo": "fita",
+          "cor": "#f1e0d6"
+        }
+      ],
+      "topo": "cupula",
+      "podio": "arcadas",
+      "beiral": null,
+      "acento": "#c9b27c",
+      "arquivos": [
+        "classica_trilhas/podio.svg",
+        "classica_trilhas/pe.svg",
+        "classica_trilhas/cabeca_v1.svg",
+        "classica_trilhas/cabeca_v2_acc.svg",
+        "classica_trilhas/corpo1_colunas_h24.svg",
+        "classica_trilhas/corpo1_colunas_h48.svg",
+        "classica_trilhas/corpo2_colunas_h24.svg",
+        "classica_trilhas/corpo2_colunas_h48.svg",
+        "classica_trilhas/corpo3_grade_h24.svg",
+        "classica_trilhas/corpo3_grade_h48.svg",
+        "classica_trilhas/corpo4_fita_h24.svg",
+        "classica_trilhas/corpo4_fita_h48.svg",
+        "classica_trilhas/topo.svg",
+        "classica_trilhas/quadra_real.svg"
+      ]
+    },
+    "jazz_soul": {
+      "nome": "Jazz, Soul & Funk",
+      "estilo_json": "artdeco",
+      "hp": 22,
+      "alturas_andares": [
+        11,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        16
+      ],
+      "corpos": [
+        {
+          "modo": "colunas",
+          "cor": "#a9b8d6"
+        },
+        {
+          "modo": "vidro",
+          "cor": "#9fcfcf"
+        },
+        {
+          "modo": "colunas",
+          "cor": "#d9b5c0"
+        },
+        {
+          "modo": "grade",
+          "cor": "#c9b8a0"
+        }
+      ],
+      "topo": "escalonado",
+      "podio": "vitrine",
+      "beiral": null,
+      "acento": "#d9b45e",
+      "arquivos": [
+        "jazz_soul/podio.svg",
+        "jazz_soul/pe.svg",
+        "jazz_soul/cabeca_v1.svg",
+        "jazz_soul/cabeca_v2_acc.svg",
+        "jazz_soul/corpo1_colunas_h24.svg",
+        "jazz_soul/corpo1_colunas_h48.svg",
+        "jazz_soul/corpo2_vidro_h24.svg",
+        "jazz_soul/corpo2_vidro_h48.svg",
+        "jazz_soul/corpo3_colunas_h24.svg",
+        "jazz_soul/corpo3_colunas_h48.svg",
+        "jazz_soul/corpo4_grade_h24.svg",
+        "jazz_soul/corpo4_grade_h48.svg",
+        "jazz_soul/topo.svg",
+        "jazz_soul/quadra_real.svg"
+      ]
+    },
+    "outros": {
+      "nome": "Outros",
+      "estilo_json": "neutral",
+      "hp": 30,
+      "alturas_andares": [
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        15,
+        16
+      ],
+      "corpos": [
+        {
+          "modo": "grade",
+          "cor": "#d8d4cc"
+        },
+        {
+          "modo": "fita",
+          "cor": "#cfd3d4"
+        },
+        {
+          "modo": "grade",
+          "cor": "#ddd0c4"
+        },
+        {
+          "modo": "fita",
+          "cor": "#d4cfc9"
+        }
+      ],
+      "topo": "plano",
+      "podio": "docas",
+      "beiral": null,
+      "acento": "#b9b3a8",
+      "arquivos": [
+        "outros/podio.svg",
+        "outros/pe.svg",
+        "outros/cabeca_v1.svg",
+        "outros/cabeca_v2_acc.svg",
+        "outros/corpo1_grade_h24.svg",
+        "outros/corpo1_grade_h48.svg",
+        "outros/corpo2_fita_h24.svg",
+        "outros/corpo2_fita_h48.svg",
+        "outros/corpo3_grade_h24.svg",
+        "outros/corpo3_grade_h48.svg",
+        "outros/corpo4_fita_h24.svg",
+        "outros/corpo4_fita_h48.svg",
+        "outros/topo.svg",
+        "outros/quadra_real.svg"
+      ]
+    }
+  }
+}
