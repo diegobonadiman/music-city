@@ -1,0 +1,3 @@
+# Dependências do pipeline em scripts/ (ajuste conforme os seus scripts). tools/gen_music_city.py usa só a biblioteca padrão.
+requests
+pyyaml

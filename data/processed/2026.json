@@ -1,0 +1,3458 @@
+{
+  "year": 2026,
+  "generated_at": "2026-11-26T20:56:18",
+  "totals": {
+    "minutes": 25726.9,
+    "plays": 7002,
+    "artists": 1018,
+    "estimated_share": 0.19
+  },
+  "duration_fallback_minutes": 3.53,
+  "genres": [
+    {
+      "id": "indie",
+      "name": "Indie",
+      "style": "midcentury",
+      "minutes": 7009.1,
+      "plays": 1860,
+      "share": 0.272,
+      "artist_count": 190,
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "minutes": 1125.0,
+          "plays": 244,
+          "estimated_share": 0.1,
+          "top_tracks": [
+            {
+              "name": "Mariners Apartment Complex",
+              "plays": 20,
+              "minutes": 82.0
+            },
+            {
+              "name": "Brooklyn Baby",
+              "plays": 17,
+              "minutes": 99.5
+            },
+            {
+              "name": "Pretty When You Cry",
+              "plays": 16,
+              "minutes": 60.3
+            },
+            {
+              "name": "How to disappear",
+              "plays": 13,
+              "minutes": 49.4
+            },
+            {
+              "name": "Sad Girl",
+              "plays": 9,
+              "minutes": 47.5
+            }
+          ]
+        },
+        {
+          "name": "Mitski",
+          "minutes": 758.1,
+          "plays": 270,
+          "estimated_share": 0.11,
+          "top_tracks": [
+            {
+              "name": "My Love Mine All Mine",
+              "plays": 14,
+              "minutes": 32.7
+            },
+            {
+              "name": "I Don't Like My Mind",
+              "plays": 13,
+              "minutes": 30.6
+            },
+            {
+              "name": "Bug Like an Angel",
+              "plays": 11,
+              "minutes": 38.9
+            },
+            {
+              "name": "Old Friend",
+              "plays": 11,
+              "minutes": 20.7
+            },
+            {
+              "name": "Geyser",
+              "plays": 10,
+              "minutes": 23.8
+            }
+          ]
+        },
+        {
+          "name": "beabadoobee",
+          "minutes": 380.8,
+          "plays": 128,
+          "estimated_share": 0.07,
+          "top_tracks": [
+            {
+              "name": "the way things go",
+              "plays": 12,
+              "minutes": 37.4
+            },
+            {
+              "name": "Coming Home",
+              "plays": 10,
+              "minutes": 22.5
+            },
+            {
+              "name": "write me a letter",
+              "plays": 5,
+              "minutes": 16.2
+            },
+            {
+              "name": "In Motion",
+              "plays": 5,
+              "minutes": 15.6
+            },
+            {
+              "name": "Switchblade",
+              "plays": 5,
+              "minutes": 15.1
+            }
+          ]
+        },
+        {
+          "name": "Florence + the Machine",
+          "minutes": 309.0,
+          "plays": 75,
+          "estimated_share": 0.38,
+          "top_tracks": [
+            {
+              "name": "Which Witch",
+              "plays": 3,
+              "minutes": 12.9
+            },
+            {
+              "name": "Sympathy Magic",
+              "plays": 2,
+              "minutes": 13.4
+            },
+            {
+              "name": "One Of The Greats",
+              "plays": 2,
+              "minutes": 13.1
+            },
+            {
+              "name": "Everybody Scream",
+              "plays": 2,
+              "minutes": 10.5
+            },
+            {
+              "name": "Queen of Peace",
+              "plays": 2,
+              "minutes": 10.2
+            }
+          ]
+        },
+        {
+          "name": "Carne Doce",
+          "minutes": 291.5,
+          "plays": 73,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Noite dos Tristes",
+              "plays": 18,
+              "minutes": 66.9
+            },
+            {
+              "name": "Na Bad",
+              "plays": 15,
+              "minutes": 57.2
+            },
+            {
+              "name": "Festa",
+              "plays": 9,
+              "minutes": 43.2
+            },
+            {
+              "name": "Cererê",
+              "plays": 5,
+              "minutes": 20.9
+            },
+            {
+              "name": "Metagreste",
+              "plays": 5,
+              "minutes": 15.9
+            }
+          ]
+        },
+        {
+          "name": "Supercombo",
+          "minutes": 289.2,
+          "plays": 88,
+          "estimated_share": 0.05,
+          "top_tracks": [
+            {
+              "name": "A Transmissão",
+              "plays": 6,
+              "minutes": 14.1
+            },
+            {
+              "name": "Piseiro Black Sabbath",
+              "plays": 5,
+              "minutes": 19.5
+            },
+            {
+              "name": "Monstros",
+              "plays": 4,
+              "minutes": 16.3
+            },
+            {
+              "name": "Deixa a Maré Te Levar",
+              "plays": 4,
+              "minutes": 14.7
+            },
+            {
+              "name": "Alento",
+              "plays": 4,
+              "minutes": 10.9
+            }
+          ]
+        },
+        {
+          "name": "Arctic Monkeys",
+          "minutes": 214.8,
+          "plays": 62,
+          "estimated_share": 0.21,
+          "top_tracks": [
+            {
+              "name": "Crying Lightning",
+              "plays": 5,
+              "minutes": 18.0
+            },
+            {
+              "name": "Dangerous Animals",
+              "plays": 5,
+              "minutes": 17.7
+            },
+            {
+              "name": "My Propeller",
+              "plays": 5,
+              "minutes": 17.1
+            },
+            {
+              "name": "Who the Fuck Are Arctic Monkeys?",
+              "plays": 3,
+              "minutes": 16.9
+            },
+            {
+              "name": "Secret Door",
+              "plays": 3,
+              "minutes": 11.2
+            }
+          ]
+        },
+        {
+          "name": "Arcade Fire",
+          "minutes": 182.3,
+          "plays": 28,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Reflektor",
+              "plays": 18,
+              "minutes": 135.9
+            },
+            {
+              "name": "Ready to Start",
+              "plays": 5,
+              "minutes": 21.2
+            },
+            {
+              "name": "The Suburbs",
+              "plays": 3,
+              "minutes": 15.8
+            },
+            {
+              "name": "My Body Is a Cage",
+              "plays": 1,
+              "minutes": 4.8
+            },
+            {
+              "name": "Modern Man",
+              "plays": 1,
+              "minutes": 4.7
+            }
+          ]
+        },
+        {
+          "name": "Outros (182 artistas)",
+          "minutes": 3458.2,
+          "plays": 892,
+          "estimated_share": 0.16,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 182
+        }
+      ]
+    },
+    {
+      "id": "rock",
+      "name": "Rock",
+      "style": "industrial",
+      "minutes": 3761.2,
+      "plays": 969,
+      "share": 0.146,
+      "artist_count": 120,
+      "artists": [
+        {
+          "name": "El Cuarteto De Nos",
+          "minutes": 381.1,
+          "plays": 98,
+          "estimated_share": 0.02,
+          "top_tracks": [
+            {
+              "name": "Breve descripción de mi persona",
+              "plays": 22,
+              "minutes": 81.4
+            },
+            {
+              "name": "Nada Me Da Satisfacción",
+              "plays": 21,
+              "minutes": 81.9
+            },
+            {
+              "name": "Ya no sé que hacer conmigo",
+              "plays": 20,
+              "minutes": 80.3
+            },
+            {
+              "name": "Bipolar",
+              "plays": 5,
+              "minutes": 20.6
+            },
+            {
+              "name": "Miguel Gritar",
+              "plays": 4,
+              "minutes": 16.5
+            }
+          ]
+        },
+        {
+          "name": "Highly Suspect",
+          "minutes": 379.5,
+          "plays": 97,
+          "estimated_share": 0.05,
+          "top_tracks": [
+            {
+              "name": "Lydia",
+              "plays": 14,
+              "minutes": 56.5
+            },
+            {
+              "name": "Lost",
+              "plays": 9,
+              "minutes": 37.4
+            },
+            {
+              "name": "Mister Asylum",
+              "plays": 8,
+              "minutes": 32.4
+            },
+            {
+              "name": "Bath Salts",
+              "plays": 7,
+              "minutes": 27.9
+            },
+            {
+              "name": "Mom",
+              "plays": 5,
+              "minutes": 24.8
+            }
+          ]
+        },
+        {
+          "name": "Halestorm",
+          "minutes": 218.7,
+          "plays": 61,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "The Steeple",
+              "plays": 9,
+              "minutes": 31.1
+            },
+            {
+              "name": "Back From the Dead",
+              "plays": 7,
+              "minutes": 24.4
+            },
+            {
+              "name": "Amen",
+              "plays": 4,
+              "minutes": 12.6
+            },
+            {
+              "name": "Scream",
+              "plays": 3,
+              "minutes": 12.1
+            },
+            {
+              "name": "The Reckoning",
+              "plays": 3,
+              "minutes": 11.2
+            }
+          ]
+        },
+        {
+          "name": "Scalene",
+          "minutes": 216.2,
+          "plays": 62,
+          "estimated_share": 0.18,
+          "top_tracks": [
+            {
+              "name": "Sublimação",
+              "plays": 6,
+              "minutes": 25.9
+            },
+            {
+              "name": "O Peso da Pena",
+              "plays": 6,
+              "minutes": 23.5
+            },
+            {
+              "name": "Fogo",
+              "plays": 5,
+              "minutes": 18.1
+            },
+            {
+              "name": "Histeria",
+              "plays": 5,
+              "minutes": 14.6
+            },
+            {
+              "name": "Gravidade",
+              "plays": 5,
+              "minutes": 14.2
+            }
+          ]
+        },
+        {
+          "name": "Sleep Token",
+          "minutes": 169.2,
+          "plays": 32,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Chokehold",
+              "plays": 6,
+              "minutes": 30.4
+            },
+            {
+              "name": "The Summoning",
+              "plays": 4,
+              "minutes": 26.3
+            },
+            {
+              "name": "Ascensionism",
+              "plays": 3,
+              "minutes": 21.4
+            },
+            {
+              "name": "Vore",
+              "plays": 3,
+              "minutes": 16.9
+            },
+            {
+              "name": "Are You Really Okay?",
+              "plays": 3,
+              "minutes": 15.3
+            }
+          ]
+        },
+        {
+          "name": "Hayley Williams",
+          "minutes": 166.9,
+          "plays": 56,
+          "estimated_share": 0.15,
+          "top_tracks": [
+            {
+              "name": "Ice In My OJ",
+              "plays": 17,
+              "minutes": 37.4
+            },
+            {
+              "name": "Glum",
+              "plays": 14,
+              "minutes": 44.6
+            },
+            {
+              "name": "Ego Death At A Bachelorette Party",
+              "plays": 13,
+              "minutes": 43.1
+            },
+            {
+              "name": "Blood Bros (Official Visualizer)",
+              "plays": 2,
+              "minutes": 7.1
+            },
+            {
+              "name": "Dream Girl In Shibuya",
+              "plays": 1,
+              "minutes": 4.4
+            }
+          ]
+        },
+        {
+          "name": "Pearl Jam",
+          "minutes": 115.9,
+          "plays": 23,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Even Flow",
+              "plays": 3,
+              "minutes": 16.2
+            },
+            {
+              "name": "Porch",
+              "plays": 2,
+              "minutes": 14.0
+            },
+            {
+              "name": "Garden",
+              "plays": 2,
+              "minutes": 13.5
+            },
+            {
+              "name": "Black",
+              "plays": 2,
+              "minutes": 12.0
+            },
+            {
+              "name": "Jeremy",
+              "plays": 2,
+              "minutes": 10.7
+            }
+          ]
+        },
+        {
+          "name": "Móveis Coloniais de Acaju",
+          "minutes": 108.8,
+          "plays": 28,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Cego",
+              "plays": 20,
+              "minutes": 71.7
+            },
+            {
+              "name": "Seria o rolex?",
+              "plays": 2,
+              "minutes": 7.8
+            },
+            {
+              "name": "Aluga-se-vende",
+              "plays": 1,
+              "minutes": 5.8
+            },
+            {
+              "name": "Perca peso",
+              "plays": 1,
+              "minutes": 5.3
+            },
+            {
+              "name": "Copacabana",
+              "plays": 1,
+              "minutes": 5.2
+            }
+          ]
+        },
+        {
+          "name": "Outros (112 artistas)",
+          "minutes": 2004.8,
+          "plays": 512,
+          "estimated_share": 0.18,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 112
+        }
+      ]
+    },
+    {
+      "id": "asia",
+      "name": "K-pop, J-pop & J-rock",
+      "style": "pagoda",
+      "minutes": 2863.5,
+      "plays": 889,
+      "share": 0.111,
+      "artist_count": 102,
+      "artists": [
+        {
+          "name": "Dreamcatcher",
+          "minutes": 546.6,
+          "plays": 178,
+          "estimated_share": 0.21,
+          "top_tracks": [
+            {
+              "name": "BONVOYAGE",
+              "plays": 12,
+              "minutes": 42.6
+            },
+            {
+              "name": "OOTD",
+              "plays": 7,
+              "minutes": 20.5
+            },
+            {
+              "name": "Propose",
+              "plays": 6,
+              "minutes": 19.2
+            },
+            {
+              "name": "Odd Eye",
+              "plays": 6,
+              "minutes": 18.4
+            },
+            {
+              "name": "Intro : From us",
+              "plays": 6,
+              "minutes": 6.8
+            }
+          ]
+        },
+        {
+          "name": "ASIAN KUNG-FU GENERATION",
+          "minutes": 386.5,
+          "plays": 108,
+          "estimated_share": 0.93,
+          "top_tracks": [
+            {
+              "name": "トラベログ - Travelogue",
+              "plays": 8,
+              "minutes": 28.3
+            },
+            {
+              "name": "ネオテニー - Neoteny",
+              "plays": 8,
+              "minutes": 28.3
+            },
+            {
+              "name": "旅立つ君へ - To You. The Departing",
+              "plays": 8,
+              "minutes": 28.3
+            },
+            {
+              "name": "ワールド ワールド ワールド - World World World",
+              "plays": 8,
+              "minutes": 28.3
+            },
+            {
+              "name": "アフターダーク - After Dark",
+              "plays": 7,
+              "minutes": 24.7
+            }
+          ]
+        },
+        {
+          "name": "ChRocktikal",
+          "minutes": 262.1,
+          "plays": 78,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "PEACE",
+              "plays": 9,
+              "minutes": 26.7
+            },
+            {
+              "name": "Iris",
+              "plays": 7,
+              "minutes": 31.3
+            },
+            {
+              "name": "Myself",
+              "plays": 7,
+              "minutes": 27.8
+            },
+            {
+              "name": "Masterpiece",
+              "plays": 7,
+              "minutes": 27.6
+            },
+            {
+              "name": "Shame",
+              "plays": 7,
+              "minutes": 25.9
+            }
+          ]
+        },
+        {
+          "name": "BTS",
+          "minutes": 179.1,
+          "plays": 61,
+          "estimated_share": 0.08,
+          "top_tracks": [
+            {
+              "name": "Body to Body",
+              "plays": 7,
+              "minutes": 22.1
+            },
+            {
+              "name": "Hooligan",
+              "plays": 7,
+              "minutes": 21.2
+            },
+            {
+              "name": "FYA",
+              "plays": 7,
+              "minutes": 21.0
+            },
+            {
+              "name": "2.0",
+              "plays": 6,
+              "minutes": 16.9
+            },
+            {
+              "name": "Aliens",
+              "plays": 6,
+              "minutes": 16.7
+            }
+          ]
+        },
+        {
+          "name": "BLACKPINK",
+          "minutes": 156.8,
+          "plays": 50,
+          "estimated_share": 0.23,
+          "top_tracks": [
+            {
+              "name": "Pink Venom",
+              "plays": 9,
+              "minutes": 27.4
+            },
+            {
+              "name": "Shut Down",
+              "plays": 7,
+              "minutes": 20.4
+            },
+            {
+              "name": "Typa Girl",
+              "plays": 5,
+              "minutes": 14.9
+            },
+            {
+              "name": "뛰어(JUMP)",
+              "plays": 4,
+              "minutes": 14.1
+            },
+            {
+              "name": "Yeah Yeah Yeah",
+              "plays": 4,
+              "minutes": 11.9
+            }
+          ]
+        },
+        {
+          "name": "UAU",
+          "minutes": 144.7,
+          "plays": 49,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Sacrifice",
+              "plays": 10,
+              "minutes": 34.8
+            },
+            {
+              "name": "Attitude",
+              "plays": 10,
+              "minutes": 28.2
+            },
+            {
+              "name": "2 Months",
+              "plays": 10,
+              "minutes": 24.5
+            },
+            {
+              "name": "Good Luck",
+              "plays": 9,
+              "minutes": 25.5
+            },
+            {
+              "name": "GENE",
+              "plays": 2,
+              "minutes": 7.1
+            }
+          ]
+        },
+        {
+          "name": "aespa",
+          "minutes": 85.9,
+          "plays": 24,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Next Level",
+              "plays": 6,
+              "minutes": 22.5
+            },
+            {
+              "name": "Drama",
+              "plays": 6,
+              "minutes": 21.4
+            },
+            {
+              "name": "Spicy",
+              "plays": 5,
+              "minutes": 16.6
+            },
+            {
+              "name": "Savage",
+              "plays": 2,
+              "minutes": 9.9
+            },
+            {
+              "name": "Black Mamba",
+              "plays": 2,
+              "minutes": 6.1
+            }
+          ]
+        },
+        {
+          "name": "Pluma",
+          "minutes": 74.8,
+          "plays": 22,
+          "estimated_share": 0.24,
+          "top_tracks": [
+            {
+              "name": "Jardins",
+              "plays": 10,
+              "minutes": 29.8
+            },
+            {
+              "name": "Quando Eu Tô Perto",
+              "plays": 6,
+              "minutes": 24.0
+            },
+            {
+              "name": "Quando Eu Tô Perto",
+              "plays": 4,
+              "minutes": 14.1
+            },
+            {
+              "name": "Se Você Quiser",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Atrasado, Passado",
+              "plays": 1,
+              "minutes": 3.4
+            }
+          ]
+        },
+        {
+          "name": "Outros (94 artistas)",
+          "minutes": 1026.9,
+          "plays": 319,
+          "estimated_share": 0.25,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 94
+        }
+      ]
+    },
+    {
+      "id": "metal",
+      "name": "Metal & Hardcore",
+      "style": "gothic",
+      "minutes": 1939.8,
+      "plays": 515,
+      "share": 0.075,
+      "artist_count": 66,
+      "artists": [
+        {
+          "name": "Sangue de Bode",
+          "minutes": 377.6,
+          "plays": 113,
+          "estimated_share": 0.02,
+          "top_tracks": [
+            {
+              "name": "Palavras São Só Barulhos",
+              "plays": 17,
+              "minutes": 50.1
+            },
+            {
+              "name": "Máxima Miséria",
+              "plays": 6,
+              "minutes": 23.3
+            },
+            {
+              "name": "Quase Fantasma",
+              "plays": 6,
+              "minutes": 22.8
+            },
+            {
+              "name": "O Mundo Acabou e o Novo Mundo Também",
+              "plays": 6,
+              "minutes": 21.6
+            },
+            {
+              "name": "Massacres",
+              "plays": 6,
+              "minutes": 20.9
+            }
+          ]
+        },
+        {
+          "name": "Bring Me the Horizon",
+          "minutes": 286.4,
+          "plays": 78,
+          "estimated_share": 0.41,
+          "top_tracks": [
+            {
+              "name": "Sleepwalking",
+              "plays": 4,
+              "minutes": 15.3
+            },
+            {
+              "name": "sugar honey ice & tea",
+              "plays": 3,
+              "minutes": 13.1
+            },
+            {
+              "name": "Can You Feel My Heart",
+              "plays": 3,
+              "minutes": 11.4
+            },
+            {
+              "name": "in the dark",
+              "plays": 2,
+              "minutes": 9.0
+            },
+            {
+              "name": "why you gotta kick me when i'm down?",
+              "plays": 2,
+              "minutes": 9.0
+            }
+          ]
+        },
+        {
+          "name": "Matanza",
+          "minutes": 173.2,
+          "plays": 55,
+          "estimated_share": 0.53,
+          "top_tracks": [
+            {
+              "name": "Remedios Demais",
+              "plays": 6,
+              "minutes": 21.2
+            },
+            {
+              "name": "Melhor Sem Voce",
+              "plays": 4,
+              "minutes": 14.1
+            },
+            {
+              "name": "Carvao, Enxofre e Salitre",
+              "plays": 4,
+              "minutes": 14.1
+            },
+            {
+              "name": "Escarnio",
+              "plays": 4,
+              "minutes": 14.1
+            },
+            {
+              "name": "Ela Nao Me Perdoou",
+              "plays": 4,
+              "minutes": 14.1
+            }
+          ]
+        },
+        {
+          "name": "Head",
+          "minutes": 117.5,
+          "plays": 21,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "L.O.V.E.",
+              "plays": 4,
+              "minutes": 26.0
+            },
+            {
+              "name": "Flush",
+              "plays": 4,
+              "minutes": 17.7
+            },
+            {
+              "name": "Re-Bel",
+              "plays": 3,
+              "minutes": 17.0
+            },
+            {
+              "name": "Loyalty",
+              "plays": 3,
+              "minutes": 15.3
+            },
+            {
+              "name": "Home",
+              "plays": 2,
+              "minutes": 13.7
+            }
+          ]
+        },
+        {
+          "name": "As I Lay Dying",
+          "minutes": 105.2,
+          "plays": 28,
+          "estimated_share": 0.03,
+          "top_tracks": [
+            {
+              "name": "The Darkest Nights",
+              "plays": 7,
+              "minutes": 26.9
+            },
+            {
+              "name": "Parallels",
+              "plays": 2,
+              "minutes": 9.9
+            },
+            {
+              "name": "Through Struggle",
+              "plays": 2,
+              "minutes": 8.1
+            },
+            {
+              "name": "Illusions",
+              "plays": 1,
+              "minutes": 5.8
+            },
+            {
+              "name": "Forsaken",
+              "plays": 1,
+              "minutes": 5.3
+            }
+          ]
+        },
+        {
+          "name": "Korn",
+          "minutes": 88.0,
+          "plays": 24,
+          "estimated_share": 0.16,
+          "top_tracks": [
+            {
+              "name": "Throw Me Away (Live At MTV Studio, NYC, 2006)",
+              "plays": 1,
+              "minutes": 6.3
+            },
+            {
+              "name": "H@rd3r",
+              "plays": 1,
+              "minutes": 4.8
+            },
+            {
+              "name": "This Loss",
+              "plays": 1,
+              "minutes": 4.7
+            },
+            {
+              "name": "Lullaby For A Sadist",
+              "plays": 1,
+              "minutes": 4.3
+            },
+            {
+              "name": "Blind",
+              "plays": 1,
+              "minutes": 4.3
+            }
+          ]
+        },
+        {
+          "name": "Ghost Bath",
+          "minutes": 61.3,
+          "plays": 13,
+          "estimated_share": 0.06,
+          "top_tracks": [
+            {
+              "name": "Golden Number",
+              "plays": 1,
+              "minutes": 9.1
+            },
+            {
+              "name": "Happyhouse",
+              "plays": 1,
+              "minutes": 8.7
+            },
+            {
+              "name": "The Silver Flower, Pt. 2",
+              "plays": 1,
+              "minutes": 7.5
+            },
+            {
+              "name": "Death and the Maiden",
+              "plays": 1,
+              "minutes": 6.4
+            },
+            {
+              "name": "Calling",
+              "plays": 1,
+              "minutes": 5.8
+            }
+          ]
+        },
+        {
+          "name": "Slipknot",
+          "minutes": 56.9,
+          "plays": 14,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "The Dying Song (Time to Sing)",
+              "plays": 3,
+              "minutes": 10.2
+            },
+            {
+              "name": "Duality",
+              "plays": 2,
+              "minutes": 8.4
+            },
+            {
+              "name": "Gematria (The Killing Name)",
+              "plays": 1,
+              "minutes": 6.0
+            },
+            {
+              "name": "Adderall",
+              "plays": 1,
+              "minutes": 5.7
+            },
+            {
+              "name": "The Chapeltown Rag",
+              "plays": 1,
+              "minutes": 4.8
+            }
+          ]
+        },
+        {
+          "name": "Outros (58 artistas)",
+          "minutes": 673.6,
+          "plays": 169,
+          "estimated_share": 0.2,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 58
+        }
+      ]
+    },
+    {
+      "id": "mpb",
+      "name": "MPB & Brasil",
+      "style": "brazilian_modernism",
+      "minutes": 1512.0,
+      "plays": 419,
+      "share": 0.059,
+      "artist_count": 47,
+      "artists": [
+        {
+          "name": "Tulipa Ruiz",
+          "minutes": 308.3,
+          "plays": 88,
+          "estimated_share": 0.05,
+          "top_tracks": [
+            {
+              "name": "Samaúma",
+              "plays": 6,
+              "minutes": 30.5
+            },
+            {
+              "name": "Estardalhaço",
+              "plays": 6,
+              "minutes": 17.2
+            },
+            {
+              "name": "Pluma Black",
+              "plays": 6,
+              "minutes": 13.3
+            },
+            {
+              "name": "Víbora",
+              "plays": 5,
+              "minutes": 27.2
+            },
+            {
+              "name": "Novelos",
+              "plays": 5,
+              "minutes": 23.1
+            }
+          ]
+        },
+        {
+          "name": "Cícero",
+          "minutes": 247.3,
+          "plays": 76,
+          "estimated_share": 0.27,
+          "top_tracks": [
+            {
+              "name": "Frevo por acaso N˚2",
+              "plays": 15,
+              "minutes": 53.0
+            },
+            {
+              "name": "A Praia",
+              "plays": 12,
+              "minutes": 39.6
+            },
+            {
+              "name": "Frevo por Acaso",
+              "plays": 11,
+              "minutes": 42.0
+            },
+            {
+              "name": "Capim-Limão",
+              "plays": 10,
+              "minutes": 26.3
+            },
+            {
+              "name": "Falso Azul",
+              "plays": 4,
+              "minutes": 10.7
+            }
+          ]
+        },
+        {
+          "name": "Gilberto Gil",
+          "minutes": 162.5,
+          "plays": 40,
+          "estimated_share": 0.17,
+          "top_tracks": [
+            {
+              "name": "Quero Ser Teu Funk",
+              "plays": 3,
+              "minutes": 17.7
+            },
+            {
+              "name": "Um sonho",
+              "plays": 3,
+              "minutes": 14.3
+            },
+            {
+              "name": "Madalena (entra em beco, sai em beco)",
+              "plays": 3,
+              "minutes": 12.9
+            },
+            {
+              "name": "Buda Nagô (part. Nana Caymmi)",
+              "plays": 3,
+              "minutes": 10.6
+            },
+            {
+              "name": "Serafim",
+              "plays": 2,
+              "minutes": 10.0
+            }
+          ]
+        },
+        {
+          "name": "Baleia",
+          "minutes": 157.7,
+          "plays": 34,
+          "estimated_share": 0.02,
+          "top_tracks": [
+            {
+              "name": "Estrangeiro",
+              "plays": 6,
+              "minutes": 28.1
+            },
+            {
+              "name": "Volta",
+              "plays": 4,
+              "minutes": 22.1
+            },
+            {
+              "name": "Véspera",
+              "plays": 4,
+              "minutes": 21.5
+            },
+            {
+              "name": "Duplo-Andantes",
+              "plays": 4,
+              "minutes": 19.7
+            },
+            {
+              "name": "Língua",
+              "plays": 4,
+              "minutes": 16.3
+            }
+          ]
+        },
+        {
+          "name": "Criolo",
+          "minutes": 87.5,
+          "plays": 24,
+          "estimated_share": 0.89,
+          "top_tracks": [
+            {
+              "name": "No Vento de Nós",
+              "plays": 3,
+              "minutes": 10.6
+            },
+            {
+              "name": "Seka",
+              "plays": 3,
+              "minutes": 10.6
+            },
+            {
+              "name": "Você Não Me Quis",
+              "plays": 3,
+              "minutes": 10.6
+            },
+            {
+              "name": "E Se Livros Fossem Líquidos_ (Poeta Fora da Lei Pt II)",
+              "plays": 3,
+              "minutes": 10.6
+            },
+            {
+              "name": "Mama AFRIKA",
+              "plays": 2,
+              "minutes": 7.1
+            }
+          ]
+        },
+        {
+          "name": "Lamp",
+          "minutes": 84.7,
+          "plays": 24,
+          "estimated_share": 0.83,
+          "top_tracks": [
+            {
+              "name": "End of a Holiday",
+              "plays": 1,
+              "minutes": 4.9
+            },
+            {
+              "name": "A Summer Vacation",
+              "plays": 1,
+              "minutes": 4.4
+            },
+            {
+              "name": "今夜の二人",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "ベッドルームの午後は - Bedroom Afternoon",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "夜の霧雨 - Night Drizzle",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Milton Nascimento",
+          "minutes": 76.5,
+          "plays": 23,
+          "estimated_share": 0.05,
+          "top_tracks": [
+            {
+              "name": "Caçador de mim",
+              "plays": 6,
+              "minutes": 23.1
+            },
+            {
+              "name": "Tudo o Que Você Podia Ser",
+              "plays": 6,
+              "minutes": 17.4
+            },
+            {
+              "name": "Cais",
+              "plays": 6,
+              "minutes": 13.6
+            },
+            {
+              "name": "Trastevere",
+              "plays": 3,
+              "minutes": 13.0
+            },
+            {
+              "name": "Clube Da Esquina Nº 2",
+              "plays": 1,
+              "minutes": 5.9
+            }
+          ]
+        },
+        {
+          "name": "Clara Castro",
+          "minutes": 67.6,
+          "plays": 21,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Canções Perdidas na Calçada",
+              "plays": 11,
+              "minutes": 35.8
+            },
+            {
+              "name": "Fé na Fé",
+              "plays": 10,
+              "minutes": 31.8
+            }
+          ]
+        },
+        {
+          "name": "Outros (39 artistas)",
+          "minutes": 319.9,
+          "plays": 89,
+          "estimated_share": 0.19,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 39
+        }
+      ]
+    },
+    {
+      "id": "pop",
+      "name": "Pop",
+      "style": "postmodern",
+      "minutes": 1400.2,
+      "plays": 408,
+      "share": 0.054,
+      "artist_count": 76,
+      "artists": [
+        {
+          "name": "Bea Duarte",
+          "minutes": 234.6,
+          "plays": 68,
+          "estimated_share": 0.05,
+          "top_tracks": [
+            {
+              "name": "Pacto",
+              "plays": 23,
+              "minutes": 80.5
+            },
+            {
+              "name": "BRUXA",
+              "plays": 19,
+              "minutes": 67.5
+            },
+            {
+              "name": "Mensagem",
+              "plays": 6,
+              "minutes": 22.9
+            },
+            {
+              "name": "Mar",
+              "plays": 5,
+              "minutes": 17.9
+            },
+            {
+              "name": "Culpa",
+              "plays": 3,
+              "minutes": 10.1
+            }
+          ]
+        },
+        {
+          "name": "Chappell Roan",
+          "minutes": 169.0,
+          "plays": 45,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Good Luck, Babe!",
+              "plays": 25,
+              "minutes": 90.8
+            },
+            {
+              "name": "My Kink Is Karma",
+              "plays": 11,
+              "minutes": 40.7
+            },
+            {
+              "name": "The Subway",
+              "plays": 8,
+              "minutes": 33.6
+            },
+            {
+              "name": "Casual",
+              "plays": 1,
+              "minutes": 3.9
+            }
+          ]
+        },
+        {
+          "name": "Willow",
+          "minutes": 106.6,
+          "plays": 36,
+          "estimated_share": 0.17,
+          "top_tracks": [
+            {
+              "name": "symptom of life",
+              "plays": 10,
+              "minutes": 31.5
+            },
+            {
+              "name": "b i g f e e l i n g s",
+              "plays": 5,
+              "minutes": 22.0
+            },
+            {
+              "name": "not a fantasy",
+              "plays": 2,
+              "minutes": 4.5
+            },
+            {
+              "name": "vegetation",
+              "plays": 2,
+              "minutes": 4.1
+            },
+            {
+              "name": "sitting silently",
+              "plays": 2,
+              "minutes": 3.2
+            }
+          ]
+        },
+        {
+          "name": "Aurora",
+          "minutes": 102.9,
+          "plays": 28,
+          "estimated_share": 0.21,
+          "top_tracks": [
+            {
+              "name": "Black Water Lilies",
+              "plays": 1,
+              "minutes": 4.7
+            },
+            {
+              "name": "Through the Eyes of a Child",
+              "plays": 1,
+              "minutes": 4.6
+            },
+            {
+              "name": "The Seed",
+              "plays": 1,
+              "minutes": 4.4
+            },
+            {
+              "name": "Under the Water",
+              "plays": 1,
+              "minutes": 4.4
+            },
+            {
+              "name": "Lucky",
+              "plays": 1,
+              "minutes": 4.2
+            }
+          ]
+        },
+        {
+          "name": "ROSALÍA",
+          "minutes": 79.8,
+          "plays": 24,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Mio Cristo Piange Diamanti",
+              "plays": 2,
+              "minutes": 9.0
+            },
+            {
+              "name": "La Yugular",
+              "plays": 2,
+              "minutes": 8.6
+            },
+            {
+              "name": "Porcelana",
+              "plays": 2,
+              "minutes": 8.3
+            },
+            {
+              "name": "Divinize",
+              "plays": 2,
+              "minutes": 8.1
+            },
+            {
+              "name": "Reliquia",
+              "plays": 2,
+              "minutes": 7.7
+            }
+          ]
+        },
+        {
+          "name": "韩东",
+          "minutes": 59.5,
+          "plays": 18,
+          "estimated_share": 0.36,
+          "top_tracks": [
+            {
+              "name": "Dreamer (倏尔)",
+              "plays": 4,
+              "minutes": 15.7
+            },
+            {
+              "name": "Gray Zone (灰色地带)",
+              "plays": 4,
+              "minutes": 12.7
+            },
+            {
+              "name": "The Best Thing (好事花生)",
+              "plays": 4,
+              "minutes": 9.9
+            },
+            {
+              "name": "Peekaboo (躲猫猫) (part. DAMI)",
+              "plays": 3,
+              "minutes": 10.6
+            },
+            {
+              "name": "【首专《AtsnstA 镜界》】［𝑷𝒆𝒆𝒌𝒂𝒃𝒐𝒐］𝐃𝐚𝐧𝐜𝐞 𝐩𝐫𝐚𝐜𝐭𝐢𝐜𝐞 (part. DAMI)",
+              "plays": 2,
+              "minutes": 7.1
+            }
+          ]
+        },
+        {
+          "name": "Ariana Grande",
+          "minutes": 55.3,
+          "plays": 16,
+          "estimated_share": 0.77,
+          "top_tracks": [
+            {
+              "name": "hate that i made you love me",
+              "plays": 2,
+              "minutes": 6.6
+            },
+            {
+              "name": "Be Alright (Official Audio)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Dangerous Woman (Official Video)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "nowhere, nobody (official visualizer)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "bad thing (bunny hop) (official visualizer)",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Lady Gaga",
+          "minutes": 54.7,
+          "plays": 14,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Disease",
+              "plays": 3,
+              "minutes": 11.6
+            },
+            {
+              "name": "Garden of Eden",
+              "plays": 2,
+              "minutes": 9.4
+            },
+            {
+              "name": "Perfect Celebrity",
+              "plays": 2,
+              "minutes": 7.2
+            },
+            {
+              "name": "How Bad Do U Want Me",
+              "plays": 1,
+              "minutes": 4.6
+            },
+            {
+              "name": "Vanish Into You",
+              "plays": 1,
+              "minutes": 4.5
+            }
+          ]
+        },
+        {
+          "name": "Outros (68 artistas)",
+          "minutes": 537.9,
+          "plays": 159,
+          "estimated_share": 0.17,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 68
+        }
+      ]
+    },
+    {
+      "id": "dreampop",
+      "name": "Dream pop & Shoegaze",
+      "style": "art_nouveau",
+      "minutes": 1344.6,
+      "plays": 396,
+      "share": 0.052,
+      "artist_count": 38,
+      "artists": [
+        {
+          "name": "Terno Rei",
+          "minutes": 263.6,
+          "plays": 88,
+          "estimated_share": 0.01,
+          "top_tracks": [
+            {
+              "name": "Luzes de Natal",
+              "plays": 17,
+              "minutes": 46.5
+            },
+            {
+              "name": "Vento na Cara",
+              "plays": 15,
+              "minutes": 52.0
+            },
+            {
+              "name": "Yoko",
+              "plays": 12,
+              "minutes": 45.0
+            },
+            {
+              "name": "São Paulo",
+              "plays": 12,
+              "minutes": 34.2
+            },
+            {
+              "name": "Estava Ali",
+              "plays": 12,
+              "minutes": 32.6
+            }
+          ]
+        },
+        {
+          "name": "Adorável Clichê",
+          "minutes": 216.9,
+          "plays": 63,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "como era antes",
+              "plays": 17,
+              "minutes": 53.0
+            },
+            {
+              "name": "Eu Só Queria Que Tudo Tivesse um Fim",
+              "plays": 15,
+              "minutes": 62.8
+            },
+            {
+              "name": "devagar",
+              "plays": 15,
+              "minutes": 43.5
+            },
+            {
+              "name": "amarga",
+              "plays": 2,
+              "minutes": 7.5
+            },
+            {
+              "name": "medo",
+              "plays": 2,
+              "minutes": 7.2
+            }
+          ]
+        },
+        {
+          "name": "gorduratrans",
+          "minutes": 143.8,
+          "plays": 46,
+          "estimated_share": 0.02,
+          "top_tracks": [
+            {
+              "name": "enterro dos ossos",
+              "plays": 15,
+              "minutes": 43.0
+            },
+            {
+              "name": "crista",
+              "plays": 14,
+              "minutes": 66.3
+            },
+            {
+              "name": "Sozinho e babaca",
+              "plays": 13,
+              "minutes": 21.2
+            },
+            {
+              "name": "VCNVQND",
+              "plays": 1,
+              "minutes": 4.1
+            },
+            {
+              "name": "arão",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Cocteau Twins",
+          "minutes": 122.0,
+          "plays": 35,
+          "estimated_share": 0.03,
+          "top_tracks": [
+            {
+              "name": "Sea, Swallow Me",
+              "plays": 13,
+              "minutes": 40.7
+            },
+            {
+              "name": "Cherry-Coloured Funk",
+              "plays": 9,
+              "minutes": 28.8
+            },
+            {
+              "name": "Pitch the Baby",
+              "plays": 2,
+              "minutes": 6.5
+            },
+            {
+              "name": "Memory Gongs",
+              "plays": 1,
+              "minutes": 7.5
+            },
+            {
+              "name": "Frou-Frou Foxes in Midsummer Fires",
+              "plays": 1,
+              "minutes": 5.6
+            }
+          ]
+        },
+        {
+          "name": "Mogwai",
+          "minutes": 97.5,
+          "plays": 25,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Special N",
+              "plays": 4,
+              "minutes": 15.3
+            },
+            {
+              "name": "I'm Jim Morrison, I'm Dead",
+              "plays": 1,
+              "minutes": 6.3
+            },
+            {
+              "name": "How to Be a Werewolf",
+              "plays": 1,
+              "minutes": 6.1
+            },
+            {
+              "name": "Death Rays",
+              "plays": 1,
+              "minutes": 6.0
+            },
+            {
+              "name": "Rano Pano",
+              "plays": 1,
+              "minutes": 5.5
+            }
+          ]
+        },
+        {
+          "name": "MASS OF THE FERMENTING DREGS",
+          "minutes": 96.8,
+          "plays": 25,
+          "estimated_share": 0.22,
+          "top_tracks": [
+            {
+              "name": "Dramatic",
+              "plays": 3,
+              "minutes": 11.3
+            },
+            {
+              "name": "1960",
+              "plays": 2,
+              "minutes": 16.9
+            },
+            {
+              "name": "Just",
+              "plays": 2,
+              "minutes": 8.9
+            },
+            {
+              "name": "鳥とリズム - Birds and rhythm",
+              "plays": 2,
+              "minutes": 7.1
+            },
+            {
+              "name": "Helluva (part. Taigen Kawabe)",
+              "plays": 2,
+              "minutes": 7.1
+            }
+          ]
+        },
+        {
+          "name": "Men I Trust",
+          "minutes": 55.0,
+          "plays": 14,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "I Come With Mud",
+              "plays": 6,
+              "minutes": 29.1
+            },
+            {
+              "name": "Tailwhip",
+              "plays": 1,
+              "minutes": 3.9
+            },
+            {
+              "name": "The Landkeeper",
+              "plays": 1,
+              "minutes": 3.7
+            },
+            {
+              "name": "Girl",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Bethlehem",
+              "plays": 1,
+              "minutes": 3.3
+            }
+          ]
+        },
+        {
+          "name": "Não Ao Futebol Moderno",
+          "minutes": 42.2,
+          "plays": 14,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Cansado de Trampar",
+              "plays": 11,
+              "minutes": 36.1
+            },
+            {
+              "name": "Saia",
+              "plays": 1,
+              "minutes": 2.2
+            },
+            {
+              "name": "Quase Jr.",
+              "plays": 1,
+              "minutes": 2.2
+            },
+            {
+              "name": "Intruso",
+              "plays": 1,
+              "minutes": 1.6
+            }
+          ]
+        },
+        {
+          "name": "Outros (30 artistas)",
+          "minutes": 306.9,
+          "plays": 86,
+          "estimated_share": 0.2,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 30
+        }
+      ]
+    },
+    {
+      "id": "folk",
+      "name": "Folk & Singer-songwriter",
+      "style": "rustic",
+      "minutes": 1239.5,
+      "plays": 309,
+      "share": 0.048,
+      "artist_count": 64,
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "minutes": 162.1,
+          "plays": 44,
+          "estimated_share": 0.02,
+          "top_tracks": [
+            {
+              "name": "Smoke Signals",
+              "plays": 5,
+              "minutes": 27.5
+            },
+            {
+              "name": "Funeral",
+              "plays": 5,
+              "minutes": 19.3
+            },
+            {
+              "name": "Kyoto",
+              "plays": 3,
+              "minutes": 9.6
+            },
+            {
+              "name": "Kill Me",
+              "plays": 2,
+              "minutes": 9.4
+            },
+            {
+              "name": "Lost Boys",
+              "plays": 2,
+              "minutes": 8.5
+            }
+          ]
+        },
+        {
+          "name": "Father John Misty",
+          "minutes": 125.1,
+          "plays": 21,
+          "estimated_share": 0.03,
+          "top_tracks": [
+            {
+              "name": "Leaving LA",
+              "plays": 2,
+              "minutes": 26.4
+            },
+            {
+              "name": "So I'm Growing Old On Magic Mountain",
+              "plays": 2,
+              "minutes": 16.3
+            },
+            {
+              "name": "Ballad of the Dying Man",
+              "plays": 2,
+              "minutes": 10.9
+            },
+            {
+              "name": "Birdie",
+              "plays": 2,
+              "minutes": 10.7
+            },
+            {
+              "name": "Total Entertainment Forever",
+              "plays": 2,
+              "minutes": 9.8
+            }
+          ]
+        },
+        {
+          "name": "Kate Bush",
+          "minutes": 62.9,
+          "plays": 13,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Cloudbusting",
+              "plays": 11,
+              "minutes": 56.8
+            },
+            {
+              "name": "Hounds of Love",
+              "plays": 2,
+              "minutes": 6.1
+            }
+          ]
+        },
+        {
+          "name": "Bon Iver",
+          "minutes": 60.8,
+          "plays": 17,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Flume",
+              "plays": 5,
+              "minutes": 17.8
+            },
+            {
+              "name": "S P E Y S I D E",
+              "plays": 5,
+              "minutes": 17.4
+            },
+            {
+              "name": "Towers",
+              "plays": 3,
+              "minutes": 10.6
+            },
+            {
+              "name": "Perth",
+              "plays": 2,
+              "minutes": 9.0
+            },
+            {
+              "name": "Hey, Ma",
+              "plays": 1,
+              "minutes": 3.6
+            }
+          ]
+        },
+        {
+          "name": "Novo Amor",
+          "minutes": 58.2,
+          "plays": 15,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Anchor",
+              "plays": 5,
+              "minutes": 21.4
+            },
+            {
+              "name": "Silvery",
+              "plays": 5,
+              "minutes": 19.4
+            },
+            {
+              "name": "State Lines",
+              "plays": 5,
+              "minutes": 17.3
+            }
+          ]
+        },
+        {
+          "name": "RY X",
+          "minutes": 47.3,
+          "plays": 4,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Bad Love",
+              "plays": 4,
+              "minutes": 47.3
+            }
+          ]
+        },
+        {
+          "name": "Big Thief",
+          "minutes": 45.7,
+          "plays": 11,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Mythological Beauty",
+              "plays": 5,
+              "minutes": 28.8
+            },
+            {
+              "name": "Velvet Ring",
+              "plays": 5,
+              "minutes": 12.9
+            },
+            {
+              "name": "Paul",
+              "plays": 1,
+              "minutes": 4.0
+            }
+          ]
+        },
+        {
+          "name": "The Tallest Man on Earth",
+          "minutes": 43.0,
+          "plays": 12,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Colors",
+              "plays": 1,
+              "minutes": 5.2
+            },
+            {
+              "name": "The Village",
+              "plays": 1,
+              "minutes": 4.2
+            },
+            {
+              "name": "Just Beyond Endless Mountain",
+              "plays": 1,
+              "minutes": 4.1
+            },
+            {
+              "name": "Deliver Me From Trying",
+              "plays": 1,
+              "minutes": 3.9
+            },
+            {
+              "name": "In The Silver Wire Up The Hill",
+              "plays": 1,
+              "minutes": 3.7
+            }
+          ]
+        },
+        {
+          "name": "Outros (56 artistas)",
+          "minutes": 634.5,
+          "plays": 172,
+          "estimated_share": 0.12,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 56
+        }
+      ]
+    },
+    {
+      "id": "rock_brasil",
+      "name": "Rock Brasil",
+      "style": "brutalist",
+      "minutes": 1028.9,
+      "plays": 288,
+      "share": 0.04,
+      "artist_count": 9,
+      "artists": [
+        {
+          "name": "Engenheiros Do Hawaii",
+          "minutes": 651.5,
+          "plays": 169,
+          "estimated_share": 0.1,
+          "top_tracks": [
+            {
+              "name": "Mapas Do Acaso",
+              "plays": 7,
+              "minutes": 42.1
+            },
+            {
+              "name": "Nunca Mais",
+              "plays": 7,
+              "minutes": 33.7
+            },
+            {
+              "name": "Pra entender (ao vivo)",
+              "plays": 7,
+              "minutes": 23.2
+            },
+            {
+              "name": "Pra ser Sincero (ao vivo)",
+              "plays": 7,
+              "minutes": 20.2
+            },
+            {
+              "name": "Quanto Vale A Vida",
+              "plays": 6,
+              "minutes": 33.5
+            }
+          ]
+        },
+        {
+          "name": "Humberto Gessinger",
+          "minutes": 313.7,
+          "plays": 101,
+          "estimated_share": 0.65,
+          "top_tracks": [
+            {
+              "name": "Sua Graça",
+              "plays": 13,
+              "minutes": 43.3
+            },
+            {
+              "name": "Terei Vivido",
+              "plays": 13,
+              "minutes": 14.3
+            },
+            {
+              "name": "Ilex Paraguariensis (Ao Vivo)",
+              "plays": 6,
+              "minutes": 21.2
+            },
+            {
+              "name": "A Noite Inteira",
+              "plays": 6,
+              "minutes": 12.8
+            },
+            {
+              "name": "Tchau Radar, a Canção (Part. Rodrigo Tavares)",
+              "plays": 5,
+              "minutes": 17.7
+            }
+          ]
+        },
+        {
+          "name": "Legião Urbana",
+          "minutes": 37.5,
+          "plays": 10,
+          "estimated_share": 0.09,
+          "top_tracks": [
+            {
+              "name": "Angra Dos Reis",
+              "plays": 1,
+              "minutes": 5.4
+            },
+            {
+              "name": "Acrilic On Canvas",
+              "plays": 1,
+              "minutes": 4.7
+            },
+            {
+              "name": "Monte Castelo",
+              "plays": 1,
+              "minutes": 4.1
+            },
+            {
+              "name": "Meninos E Meninas",
+              "plays": 1,
+              "minutes": 4.0
+            },
+            {
+              "name": "Daniel na Cova dos Leões",
+              "plays": 1,
+              "minutes": 3.9
+            }
+          ]
+        },
+        {
+          "name": "Tópaz",
+          "minutes": 7.1,
+          "plays": 2,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "Eu Sempre Esqueço",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Sem Garantia e com Defeito",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Xamã",
+          "minutes": 4.5,
+          "plays": 2,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Like A Michael",
+              "plays": 1,
+              "minutes": 2.3
+            },
+            {
+              "name": "Moça",
+              "plays": 1,
+              "minutes": 2.2
+            }
+          ]
+        },
+        {
+          "name": "Os Paralamas Do Sucesso",
+          "minutes": 4.3,
+          "plays": 1,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Aonde Quer Que Eu Vá",
+              "plays": 1,
+              "minutes": 4.3
+            }
+          ]
+        },
+        {
+          "name": "Nenhum de Nós",
+          "minutes": 3.5,
+          "plays": 1,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Amanhã ou Depois",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Xamã e Neo Beats",
+          "minutes": 3.5,
+          "plays": 1,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "Leão",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "TÓPAZ",
+          "minutes": 3.2,
+          "plays": 1,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Ser Humano",
+              "plays": 1,
+              "minutes": 3.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emo",
+      "name": "Emo & Post-hardcore",
+      "style": "victorian",
+      "minutes": 912.8,
+      "plays": 194,
+      "share": 0.035,
+      "artist_count": 17,
+      "artists": [
+        {
+          "name": "Fresno",
+          "minutes": 598.8,
+          "plays": 130,
+          "estimated_share": 0.02,
+          "top_tracks": [
+            {
+              "name": "Poeira Estelar",
+              "plays": 14,
+              "minutes": 65.8
+            },
+            {
+              "name": "Abrace Sua Sombra",
+              "plays": 13,
+              "minutes": 62.8
+            },
+            {
+              "name": "Eu Sou a Maré Viva",
+              "plays": 8,
+              "minutes": 32.1
+            },
+            {
+              "name": "Axis Mundi",
+              "plays": 6,
+              "minutes": 35.5
+            },
+            {
+              "name": "Sexto Andar",
+              "plays": 6,
+              "minutes": 34.8
+            }
+          ]
+        },
+        {
+          "name": "TTNG",
+          "minutes": 125.0,
+          "plays": 29,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "And I'll Tell You For Why",
+              "plays": 5,
+              "minutes": 24.3
+            },
+            {
+              "name": "26 Is Dancier Than 4",
+              "plays": 5,
+              "minutes": 24.0
+            },
+            {
+              "name": "I'll Forget About You Throwing That Rock Because That Dance Was Pretty Funny",
+              "plays": 5,
+              "minutes": 15.0
+            },
+            {
+              "name": "Want to Come Back to My Room and Listen to Some Belle and Sebastian",
+              "plays": 4,
+              "minutes": 21.7
+            },
+            {
+              "name": "1470 Man",
+              "plays": 4,
+              "minutes": 10.7
+            }
+          ]
+        },
+        {
+          "name": "lōtico",
+          "minutes": 107.0,
+          "plays": 14,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Ressonância",
+              "plays": 8,
+              "minutes": 53.5
+            },
+            {
+              "name": "Desdém",
+              "plays": 6,
+              "minutes": 53.5
+            }
+          ]
+        },
+        {
+          "name": "Paramore",
+          "minutes": 20.8,
+          "plays": 5,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Brick by Boring Brick",
+              "plays": 1,
+              "minutes": 4.8
+            },
+            {
+              "name": "Decode (Twilight Soundtrack Version)",
+              "plays": 1,
+              "minutes": 4.3
+            },
+            {
+              "name": "Ignorance",
+              "plays": 1,
+              "minutes": 4.3
+            },
+            {
+              "name": "Careful",
+              "plays": 1,
+              "minutes": 3.8
+            },
+            {
+              "name": "Misery Business",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Delta Sleep",
+          "minutes": 13.2,
+          "plays": 2,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Dustbusters",
+              "plays": 2,
+              "minutes": 13.2
+            }
+          ]
+        },
+        {
+          "name": "Royal Coda",
+          "minutes": 7.7,
+          "plays": 2,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "As We Fall Into Deep Waters",
+              "plays": 2,
+              "minutes": 7.7
+            }
+          ]
+        },
+        {
+          "name": "Saudade",
+          "minutes": 7.4,
+          "plays": 2,
+          "estimated_share": 0.48,
+          "top_tracks": [
+            {
+              "name": "Caramujo",
+              "plays": 1,
+              "minutes": 3.9
+            },
+            {
+              "name": "Caramujo (part. Gustavo Bertoni)",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Saosin",
+          "minutes": 3.9,
+          "plays": 1,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Starting Over Again",
+              "plays": 1,
+              "minutes": 3.9
+            }
+          ]
+        },
+        {
+          "name": "Outros (9 artistas)",
+          "minutes": 28.9,
+          "plays": 9,
+          "estimated_share": 0.49,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 9
+        }
+      ]
+    },
+    {
+      "id": "eletronica",
+      "name": "Eletrônica",
+      "style": "hightech",
+      "minutes": 723.6,
+      "plays": 192,
+      "share": 0.028,
+      "artist_count": 51,
+      "artists": [
+        {
+          "name": "Glass Animals",
+          "minutes": 130.9,
+          "plays": 35,
+          "estimated_share": 0.03,
+          "top_tracks": [
+            {
+              "name": "Dreamland",
+              "plays": 16,
+              "minutes": 54.1
+            },
+            {
+              "name": "It’s All So Incredibly Loud",
+              "plays": 14,
+              "minutes": 60.4
+            },
+            {
+              "name": "Your Love (Déjà Vu)",
+              "plays": 1,
+              "minutes": 3.9
+            },
+            {
+              "name": "((home movie: rockets)) // dreamland home movies",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Tangerine",
+              "plays": 1,
+              "minutes": 3.3
+            }
+          ]
+        },
+        {
+          "name": "Björk",
+          "minutes": 78.1,
+          "plays": 18,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Crying",
+              "plays": 7,
+              "minutes": 35.2
+            },
+            {
+              "name": "Venus as a Boy",
+              "plays": 4,
+              "minutes": 18.8
+            },
+            {
+              "name": "Ancestress",
+              "plays": 1,
+              "minutes": 7.3
+            },
+            {
+              "name": "Victimhood",
+              "plays": 1,
+              "minutes": 4.8
+            },
+            {
+              "name": "Ovule",
+              "plays": 1,
+              "minutes": 4.0
+            }
+          ]
+        },
+        {
+          "name": "Metronomy",
+          "minutes": 65.0,
+          "plays": 16,
+          "estimated_share": 0.33,
+          "top_tracks": [
+            {
+              "name": "The Bay",
+              "plays": 3,
+              "minutes": 14.5
+            },
+            {
+              "name": "The Look",
+              "plays": 3,
+              "minutes": 13.8
+            },
+            {
+              "name": "She Wants",
+              "plays": 1,
+              "minutes": 5.2
+            },
+            {
+              "name": "Love Underlined",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Some Written",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Gorillaz",
+          "minutes": 49.9,
+          "plays": 14,
+          "estimated_share": 0.92,
+          "top_tracks": [
+            {
+              "name": "Controllah (Official Audio) (part. MC Bin Laden)",
+              "plays": 4,
+              "minutes": 14.1
+            },
+            {
+              "name": "Feel Good Inc.",
+              "plays": 1,
+              "minutes": 3.9
+            },
+            {
+              "name": "New Gold (part. Tame Impala e Bootie Brown)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Cracker Island (part. Thundercat)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "The Empty Dream Machine (part. Black Thought, Johnny Marr, Anoushka Shankar e Johnny Marr and Anoushka Shankar)",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Helado Negro",
+          "minutes": 39.8,
+          "plays": 11,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Pais Nublado",
+              "plays": 1,
+              "minutes": 5.4
+            },
+            {
+              "name": "Todo Lo Que Me Falta",
+              "plays": 1,
+              "minutes": 4.6
+            },
+            {
+              "name": "Fantasma Vaga",
+              "plays": 1,
+              "minutes": 4.4
+            },
+            {
+              "name": "Seen My Aura",
+              "plays": 1,
+              "minutes": 4.1
+            },
+            {
+              "name": "Running",
+              "plays": 1,
+              "minutes": 4.0
+            }
+          ]
+        },
+        {
+          "name": "Jungle",
+          "minutes": 33.6,
+          "plays": 11,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Keep Moving",
+              "plays": 1,
+              "minutes": 4.0
+            },
+            {
+              "name": "The Wave",
+              "plays": 1,
+              "minutes": 3.4
+            },
+            {
+              "name": "Heavy on My Soul",
+              "plays": 1,
+              "minutes": 3.4
+            },
+            {
+              "name": "Sunshine",
+              "plays": 1,
+              "minutes": 3.2
+            },
+            {
+              "name": "Where Are You Now?",
+              "plays": 1,
+              "minutes": 3.1
+            }
+          ]
+        },
+        {
+          "name": "Imogen Heap",
+          "minutes": 30.4,
+          "plays": 6,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Hide and Seek",
+              "plays": 5,
+              "minutes": 26.8
+            },
+            {
+              "name": "Headlock",
+              "plays": 1,
+              "minutes": 3.6
+            }
+          ]
+        },
+        {
+          "name": "Cella",
+          "minutes": 24.8,
+          "plays": 8,
+          "estimated_share": 0.28,
+          "top_tracks": [
+            {
+              "name": "ME IGNORA",
+              "plays": 1,
+              "minutes": 3.9
+            },
+            {
+              "name": "Karma (Remix)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "+5592 (Interlude)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Demais pra Você",
+              "plays": 1,
+              "minutes": 3.3
+            },
+            {
+              "name": "Encantaria",
+              "plays": 1,
+              "minutes": 3.1
+            }
+          ]
+        },
+        {
+          "name": "Outros (43 artistas)",
+          "minutes": 271.1,
+          "plays": 73,
+          "estimated_share": 0.31,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 43
+        }
+      ]
+    },
+    {
+      "id": "classica_trilhas",
+      "name": "Clássica & Trilhas",
+      "style": "neoclassical",
+      "minutes": 511.0,
+      "plays": 153,
+      "share": 0.02,
+      "artist_count": 43,
+      "artists": [
+        {
+          "name": "Darren Korb",
+          "minutes": 239.7,
+          "plays": 76,
+          "estimated_share": 0.1,
+          "top_tracks": [
+            {
+              "name": "Coasting",
+              "plays": 7,
+              "minutes": 24.4
+            },
+            {
+              "name": "Vanishing Point",
+              "plays": 6,
+              "minutes": 22.0
+            },
+            {
+              "name": "Forecast",
+              "plays": 6,
+              "minutes": 15.9
+            },
+            {
+              "name": "Water Wall",
+              "plays": 5,
+              "minutes": 19.7
+            },
+            {
+              "name": "The Spine (part. Ashley Barrett)",
+              "plays": 5,
+              "minutes": 17.7
+            }
+          ]
+        },
+        {
+          "name": "Metamorphose String Orchestra",
+          "minutes": 42.0,
+          "plays": 13,
+          "estimated_share": 0.84,
+          "top_tracks": [
+            {
+              "name": "String Quintet in E Major, G. 275: III. Minuetto",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Solomon, HWV 67: Arrival of the Queen of Sheba",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Symphony No. 4, Op. 90 \"Italian\": No. I, Allegro vivace",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "The Marriage of Figaro, K. 492: \"Overture\"",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Erlkönig, D. 328",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Richard Wagner",
+          "minutes": 17.5,
+          "plays": 3,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Ride of the Valkyries",
+              "plays": 3,
+              "minutes": 17.5
+            }
+          ]
+        },
+        {
+          "name": "CHON",
+          "minutes": 16.6,
+          "plays": 5,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Waterslide",
+              "plays": 4,
+              "minutes": 13.7
+            },
+            {
+              "name": "Bubble Dream",
+              "plays": 1,
+              "minutes": 2.9
+            }
+          ]
+        },
+        {
+          "name": "Jon Vickers e Geoffrey Parsons",
+          "minutes": 14.1,
+          "plays": 4,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "Winterreise, Op. 89, D. 911: No. 16, Letzte Hoffnung",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Winterreise, Op. 89, D. 911: No. 11, Frühlingstraum",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Winterreise, Op. 89, D. 911: No. 9, Irrlicht",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Winterreise, Op. 89, D. 911: No. 5, Der Lindenbaum",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Pyotr Ilyich Tchaikovsky",
+          "minutes": 10.8,
+          "plays": 3,
+          "estimated_share": 0.33,
+          "top_tracks": [
+            {
+              "name": "Pas De Deux",
+              "plays": 1,
+              "minutes": 4.8
+            },
+            {
+              "name": "1812 Overture (Full with Cannons)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Valse Sentimentale, Op. 51, No. 6",
+              "plays": 1,
+              "minutes": 2.4
+            }
+          ]
+        },
+        {
+          "name": "Musica Florea",
+          "minutes": 10.6,
+          "plays": 3,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "Symphony in F Major, Op. 17 No. 1: III. Adagio non troppo",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Symphony in F Major, Op. 17 No. 1: II. Allegro assai",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Symphony in F Major, Op. 17 No. 1: I. Allegro moderato",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "The Cleveland Orchestra, Lorin Maazel e Sergei Prokofiev",
+          "minutes": 10.6,
+          "plays": 3,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "Prokofiev: Romeo and Juliet, Op. 64 / Act 1: Dance Of The Knights",
+              "plays": 3,
+              "minutes": 10.6
+            }
+          ]
+        },
+        {
+          "name": "Outros (35 artistas)",
+          "minutes": 149.2,
+          "plays": 43,
+          "estimated_share": 0.71,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 35
+        }
+      ]
+    },
+    {
+      "id": "jazz_soul",
+      "name": "Jazz, Soul & Funk",
+      "style": "artdeco",
+      "minutes": 434.4,
+      "plays": 119,
+      "share": 0.017,
+      "artist_count": 49,
+      "artists": [
+        {
+          "name": "Jack White",
+          "minutes": 88.8,
+          "plays": 27,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Derecho Demonico",
+              "plays": 3,
+              "minutes": 11.7
+            },
+            {
+              "name": "You’ll Never Fix Me",
+              "plays": 3,
+              "minutes": 10.2
+            },
+            {
+              "name": "Raising the Grain",
+              "plays": 3,
+              "minutes": 9.3
+            },
+            {
+              "name": "Nobody Knows",
+              "plays": 3,
+              "minutes": 9.2
+            },
+            {
+              "name": "There's Nobody There",
+              "plays": 2,
+              "minutes": 7.9
+            }
+          ]
+        },
+        {
+          "name": "Steve Lacy",
+          "minutes": 40.2,
+          "plays": 10,
+          "estimated_share": 0.7,
+          "top_tracks": [
+            {
+              "name": "nice shoes / in your world",
+              "plays": 1,
+              "minutes": 9.1
+            },
+            {
+              "name": "lovesexdrugbomb (Visualizer) (part. Cecile Believe)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "nothing (Visualizer)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "doom (Official Video)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "show you me (Visualizer)",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Hozier",
+          "minutes": 34.4,
+          "plays": 8,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "From Eden",
+              "plays": 5,
+              "minutes": 23.4
+            },
+            {
+              "name": "Eat Your Young (Bekon's Choral Version)",
+              "plays": 3,
+              "minutes": 10.9
+            }
+          ]
+        },
+        {
+          "name": "Khruangbin",
+          "minutes": 25.8,
+          "plays": 5,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Mariella",
+              "plays": 5,
+              "minutes": 25.8
+            }
+          ]
+        },
+        {
+          "name": "Miles Davis",
+          "minutes": 25.4,
+          "plays": 5,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Love Me or Leave Me",
+              "plays": 1,
+              "minutes": 7.0
+            },
+            {
+              "name": "My Old Flame",
+              "plays": 1,
+              "minutes": 6.5
+            },
+            {
+              "name": "I See Your Face Before Me",
+              "plays": 1,
+              "minutes": 4.8
+            },
+            {
+              "name": "It Never Entered My Mind",
+              "plays": 1,
+              "minutes": 4.1
+            },
+            {
+              "name": "Smooch",
+              "plays": 1,
+              "minutes": 3.1
+            }
+          ]
+        },
+        {
+          "name": "Luísa Sonza",
+          "minutes": 23.1,
+          "plays": 9,
+          "estimated_share": 0.15,
+          "top_tracks": [
+            {
+              "name": "Recadin No Espelho",
+              "plays": 2,
+              "minutes": 4.1
+            },
+            {
+              "name": "MODO TURBO (part. Anitta)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "ANACONDA *o* ~~~",
+              "plays": 1,
+              "minutes": 3.0
+            },
+            {
+              "name": "CAFÉ DA MANHÃ ;P",
+              "plays": 1,
+              "minutes": 3.0
+            },
+            {
+              "name": "VIP *-*",
+              "plays": 1,
+              "minutes": 2.9
+            }
+          ]
+        },
+        {
+          "name": "Joesef",
+          "minutes": 18.7,
+          "plays": 5,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "The Sun Is Up Forever",
+              "plays": 5,
+              "minutes": 18.7
+            }
+          ]
+        },
+        {
+          "name": "Arlo Parks",
+          "minutes": 15.8,
+          "plays": 5,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Green Eyes",
+              "plays": 5,
+              "minutes": 15.8
+            }
+          ]
+        },
+        {
+          "name": "Outros (41 artistas)",
+          "minutes": 162.2,
+          "plays": 45,
+          "estimated_share": 0.44,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 41
+        }
+      ]
+    },
+    {
+      "id": "outros",
+      "name": "Outros",
+      "style": "neutral",
+      "minutes": 1046.4,
+      "plays": 291,
+      "share": 0.041,
+      "artist_count": 146,
+      "artists": [
+        {
+          "name": "Sono profundo",
+          "minutes": 81.9,
+          "plays": 16,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Paz Interior",
+              "plays": 16,
+              "minutes": 81.9
+            }
+          ]
+        },
+        {
+          "name": "Gustavo Ruiz",
+          "minutes": 70.7,
+          "plays": 20,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "Espiritualizadérrima (part. Alexandre Orion e Rica Amabis)",
+              "plays": 10,
+              "minutes": 35.3
+            },
+            {
+              "name": "Dolores Prestes a Levitar (part. Alexandre Orion e Rica Amabis)",
+              "plays": 8,
+              "minutes": 28.3
+            },
+            {
+              "name": "Sisudo, Parrudo e Elegante (part. Alexandre Orion e Rica Amabis)",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Porvir (part. Alexandre Orion e Rica Amabis)",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "BFDC",
+          "minutes": 42.4,
+          "plays": 12,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "Não me chame de Clarice Falcão",
+              "plays": 6,
+              "minutes": 21.2
+            },
+            {
+              "name": "Não me chame de Clarice Falcão [TINY]",
+              "plays": 6,
+              "minutes": 21.2
+            }
+          ]
+        },
+        {
+          "name": "PuTz",
+          "minutes": 38.9,
+          "plays": 11,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "eu-pedaço (part. Carol Navarro)",
+              "plays": 11,
+              "minutes": 38.9
+            }
+          ]
+        },
+        {
+          "name": "A Virgo",
+          "minutes": 34.5,
+          "plays": 7,
+          "estimated_share": 0.0,
+          "top_tracks": [
+            {
+              "name": "Sofá 7",
+              "plays": 7,
+              "minutes": 34.5
+            }
+          ]
+        },
+        {
+          "name": "Symphony No. 9 in C Major, D. 944",
+          "minutes": 31.8,
+          "plays": 9,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "The Great",
+              "plays": 9,
+              "minutes": 31.8
+            }
+          ]
+        },
+        {
+          "name": "Tariq Trotter e Danger Mouse and Black Thought",
+          "minutes": 24.7,
+          "plays": 7,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "Strangers",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Identical Deaths",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Belize",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Because",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "No Gold Teeth",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Raphaël Jouan, Orchestre national de Metz Grand Est e David Reiland",
+          "minutes": 21.2,
+          "plays": 6,
+          "estimated_share": 1.0,
+          "top_tracks": [
+            {
+              "name": "Rondo for Cello and Orchestra in G Minor, Op. 94",
+              "plays": 2,
+              "minutes": 7.1
+            },
+            {
+              "name": "Concerto for Cello and Orchestra in B Minor, Op. 104: III. Finale. Allegro moderato",
+              "plays": 2,
+              "minutes": 7.1
+            },
+            {
+              "name": "Concerto for Cello and Orchestra in B Minor, Op. 104: II. Adagio ma non troppo",
+              "plays": 1,
+              "minutes": 3.5
+            },
+            {
+              "name": "Concerto for Cello and Orchestra in B Minor, Op. 104: I. Allegro",
+              "plays": 1,
+              "minutes": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Outros (138 artistas)",
+          "minutes": 700.3,
+          "plays": 203,
+          "estimated_share": 0.81,
+          "top_tracks": [],
+          "is_other": true,
+          "artist_count": 138
+        }
+      ]
+    }
+  ]
+}
